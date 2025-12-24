@@ -1,0 +1,172 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #081b29; 
+  color: antiquewhite;
+}
+
+.header {
+  position: fixed;
+  top: 0; width: 100%; left: 0;
+  background: rgba(8, 27, 41, 0.8);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  padding: 20px 10%;
+}
+
+.logo {
+  font-size: 25px;
+  color: aqua;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a {
+  display: inline-block;
+  color: azure;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  margin-left: 35px;
+  transition: .3s;
+}
+
+.navbar a:hover { color: aqua; }
+
+.home {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://img.freepik.com/free-photo/artistic-blurry-colorful-wallpaper-background_58702-8352.jpg?semt=ais_hybrid&w=740&q=80') no-repeat center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+}
+
+.heading {
+  text-align: center;
+  font-size: 45px;
+  margin-bottom: 50px;
+}
+
+.heading span { color: aqua; }
+
+
+.skills, .projects, .contact {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill-badge {
+  padding: 15px 30px;
+  border: 2px solid aqua;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.4s;
+}
+
+.skill-badge:hover {
+  background: aqua;
+  color: #081b29;
+  box-shadow: 0 0 20px aqua;
+  transform: translateY(-5px);
+}
+
+/* Projects Section */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.5s;
+}
+
+.project-card:hover {
+  border-color: aqua;
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+.project-card h3 { color: aqua; margin-bottom: 15px; }
+
+/* Contact Section */
+.contact-info p {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.text-aqua { color: aqua; }
+
+.btn-box {
+  display: inline-block;
+  padding: 12px 28px;
+  background: aqua;
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.btn-box:hover {
+  box-shadow: 0 0 20px aqua;
+}
+.resume-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.resume-box {
+  flex: 1;
+  min-width: 300px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: left;
+  border: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+.resume-box h3 {
+  color: aqua;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.cert-list {
+  list-style: none;
+  line-height: 2;
+}
+
+.cert-list li::before {
+  content: "▹ ";
+  color: aqua;
+}
